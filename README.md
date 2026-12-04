@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/addonary-icon.png" width="128" height="128" alt="The Addonary icon"></p>
+
 # Addonary
 
 A free addon manager for World of Warcraft, with no ads and no account. It backs up your settings before
