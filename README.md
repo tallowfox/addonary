@@ -37,7 +37,16 @@ Currently for Windows.
 Run `Addonary_x.y.z_x64-setup.exe` from the latest release. It installs for your user account only and does
 not need administrator rights. The installer is not code-signed, so Windows may show a SmartScreen warning.
 To check your download, compare its SHA-256 checksum with the one on
-[tallowfox.com/addonary/verify](https://tallowfox.com/addonary/verify/). The release notes show how.
+[tallowfox.com/addonary/verify](https://tallowfox.com/addonary/verify/) for the same version. The release
+notes show how.
+
+## Who makes Addonary
+
+Tallowfox, a small software studio. For now that means one developer, who has been playing World of Warcraft
+on and off since launch.
+
+Addonary is free, with no ads. Tips go towards upkeep, the domain, new features and bug fixes.
+[Donate](https://buymeacoffee.com/tallowfox).
 
 ## Help and feedback
 
