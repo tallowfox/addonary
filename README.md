@@ -6,7 +6,7 @@ A free World of Warcraft addon manager for Forever, Retail and Classic, with no 
 
 **[Download the latest version](https://github.com/tallowfox/addonary/releases/latest)**
 
-Currently for Windows.
+For Windows x64 and Mac (Apple silicon and Intel).
 
 ## Why Addonary
 
@@ -23,19 +23,28 @@ Currently for Windows.
 
 - Shows which addons are out of date, and updates them all with one click.
 - Finds the settings left behind by addons you removed and clears them out.
-- Saves your addon list so you can load it on another PC, or send it to a friend.
+- Saves your addon list so you can take it between Windows and Mac, or send it to a friend.
 - Pins an addon to hold it on a version, or follows its beta builds.
 - Installs addons from a `.zip` you downloaded yourself.
 - Shows which addons were built for an older patch.
-- Starts the game, or restarts it with one click after you change your addons.
+- Starts Retail, Classic or Forever through Battle.net, or opens the game directly.
 - Updates itself. Updates are signed, and Addonary refuses any it cannot verify.
 - Asks once whether it may send usage counts. What is counted is on the
   [privacy page](https://tallowfox.com/privacy/).
 
 ## Installing
 
+**Windows**
+
 Run `Addonary_x.y.z_x64-setup.exe` from the latest release. It installs for your user account only and does
 not need administrator rights. The installer is not code-signed, so Windows may show a SmartScreen warning.
+
+**Mac**
+
+Open `Addonary_x.y.z_universal.dmg` in Finder. Drag Addonary to Applications, eject the disk image
+and open Addonary from Applications. Apple hasn’t notarised Addonary. See the
+[installation steps](https://tallowfox.com/addonary/#install) if macOS can’t verify the developer.
+
 To check your download, compare its SHA-256 checksum with the one on
 [tallowfox.com/addonary/verify](https://tallowfox.com/addonary/verify/) for the same version. The release
 notes show how.
